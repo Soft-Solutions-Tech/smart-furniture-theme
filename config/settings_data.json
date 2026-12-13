@@ -56,6 +56,7 @@
     "social_youtube": "https://www.youtube.com/@smartfurnitureegypt",
     "social_tiktok": "https://www.tiktok.com/@smartfurnitureegypt",
     "social_linkedin": "https://eg.linkedin.com/company/smart-furniture-s-a-i-s-a-e",
+    "favicon": "shopify://shop_images/smart-favicon-sf.jpg",
     "sections": {
       "main-gift-card": {
         "type": "main-gift-card",
@@ -154,11 +155,6 @@
       "2567389343055140935": {
         "type": "shopify://apps/microsoft-clarity/blocks/clarity_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
         "disabled": false,
-        "settings": {}
-      },
-      "144831480468751239": {
-        "type": "shopify://apps/essential-upsell/blocks/app-embed/50627fd9-24fd-4250-8614-accc12826d80",
-        "disabled": true,
         "settings": {}
       }
     },
